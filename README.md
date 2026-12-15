@@ -2,6 +2,8 @@
 
 An unofficial TWRP add-on by **IFD-OCO** for [Mjölnir 1.0 by KickinthenuT](https://github.com/KickinthenuT/Mjolnir-thor/releases/tag/v1.0). Thanks to KickinthenuT for the ROM and to ggow for the recovery. This project is not affiliated with the ROM author.
 
+**Not on Mjölnir yet?** The ROM ZIP does not fit the stock thor partition layout. The companion [Fire HDX 7 thor runbook](https://github.com/IFD-OCO/fire-hdx-thor-runbook) covers unlock, TWRP, repartitioning and installing Mjölnir 1.0.
+
 **Thor only. Flash at your own risk.** A failed flash can prevent Android from booting or cause data loss. Do not use on apollo, the December 14 final, another ROM archive or a modified System.
 
 ## Check compatibility
