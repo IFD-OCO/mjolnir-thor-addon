@@ -84,6 +84,10 @@ These are single runs on one tablet. Another startup task may have applied the s
 
 Reboot and read the value back. If the original value is unknown or anything else changed, do not guess.
 
+## Updates
+
+New releases and other old-hardware work are posted on X: [@IFD_OCO](https://x.com/IFD_OCO). Bug reports and questions go to [Issues](https://github.com/IFD-OCO/mjolnir-thor-addon/issues).
+
 ## License and source
 
 [MIT](LICENSE) covers only this project's original scripts. No ROM is bundled. The ROM, SDK tools, overlay APK and third-party software are outside that license.
